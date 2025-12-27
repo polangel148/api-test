@@ -1,0 +1,14 @@
+[project]
+name = "api-test"
+version = "0.1.0"
+description = "simple api test"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.127.1",
+    "granian[uvloop]>=2.6.0",
+    "litestar>=2.19.0",
+    "pydantic>=2.12.5",
+    "uvicorn>=0.40.0",
+    "uvloop>=0.22.1",
+]
